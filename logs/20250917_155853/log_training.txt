@@ -1,0 +1,5 @@
+2025-09-17 15:58:53 1. Parse Arguments
+2025-09-17 15:58:53 Dataset: MIMIC3, Batch size: 32, Epochs: 10
+2025-09-17 15:58:53 device: cuda:0
+2025-09-17 15:58:53 2. Load Dataset
+2025-09-17 15:58:53 正在加载和转换MIMIC3训练数据...

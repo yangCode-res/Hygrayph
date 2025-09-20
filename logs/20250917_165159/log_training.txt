@@ -1,0 +1,15 @@
+2025-09-17 16:51:59 1. Parse Arguments
+2025-09-17 16:51:59 Dataset: MIMIC3, Batch size: 32, Epochs: 10
+2025-09-17 16:51:59 device: cuda:0
+2025-09-17 16:51:59 2. Load Dataset
+2025-09-17 16:51:59 正在加载和转换MIMIC3训练数据...
+2025-09-17 16:52:04 正在加载和转换MIMIC3测试数据...
+2025-09-17 16:52:05 3. Construct DataLoader
+2025-09-17 16:52:05 4. Load Model
+2025-09-17 16:52:05 使用多标签损失函数: BCEWithLogitsLoss
+2025-09-17 16:52:05 MultiStepLRScheduler参数错误: milestones值必须在1到10之间，当前值: [5, 10, 15]
+2025-09-17 16:52:05 回退到ReduceLROnPlateau调度器
+2025-09-17 16:52:05 使用ReduceLROnPlateau调度器: factor=0.1
+2025-09-17 16:52:05 5. Start Training
+2025-09-17 16:52:05 多标签疾病预测任务 - 评估指标: AUC, F1, w-F1, Precision, Recall, R@10, R@20
+2025-09-17 16:52:05 ================= Epoch 0/10 =================

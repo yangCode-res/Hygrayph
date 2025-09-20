@@ -1,0 +1,13 @@
+2025-09-12 21:18:34 1. Parse Arguments
+2025-09-12 21:18:34 Namespace(batch_size=4, dataset='MIMIC3', decay=0.0005, deviceID=0, disease_adj_path='healthcare/data/mimic3/standard/code_adj.npz', distance_threshold=2.5, dropout=0.3, emb_dim=128, keep_rate=1, keep_rate_poi=1, lambda_cl=0.1, lr=0.001, lr_scheduler_factor=0.1, num_di_layers=3, num_epochs=1, num_geo_layers=3, num_mv_layers=3, save_dir='logs', seed=2023, temperature=0.1, use_disease_adj=False)
+2025-09-12 21:18:34 device: cuda:0
+2025-09-12 21:18:34 2. Load Dataset
+2025-09-12 21:18:34 正在加载和转换MIMIC3训练数据...
+2025-09-12 21:18:39 正在加载和转换MIMIC3测试数据...
+2025-09-12 21:18:40 3. Construct DataLoader
+2025-09-12 21:18:40 4. Load Model
+2025-09-12 21:18:40 使用多标签损失函数: BCEWithLogitsLoss
+2025-09-12 21:18:40 5. Start Training
+2025-09-12 21:18:40 多标签疾病预测任务 - 评估指标: AUC, F1, Precision, Recall
+2025-09-12 21:18:40 ================= Epoch 0/1 =================
+2025-09-12 21:18:40 Train. Batch 0/1500

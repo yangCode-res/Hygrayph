@@ -1,0 +1,14 @@
+# 忽略 data 文件夹及其所有内容
+data/
+
+# 推荐一起忽略的其他常见文件
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
+.env
